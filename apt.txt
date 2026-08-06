@@ -1,23 +1,7 @@
 # Some linux packages for basic terminal work, particularly
 # oriented at users new to Unix/cmd line environments.
 
-# installing less as more just isn't enough
-less
-
-# Basic unix tools
-man
-man-db
-manpages-posix
-manpages-dev
-manpages-posix-dev
-
-# Download/compression tools
-curl
-wget
-zip
-
 # Core text editors on a *nix box: vim and emacs
-vim
 emacs-nox
 emacs-goodies-el
 
@@ -35,28 +19,17 @@ mc
 mr
 perl-doc
 
-# Regular build tools for compiling common stuff
-build-essential
-gfortran
-
 # Dependencies for nbconvert and myst
 # LaTeX tools
-texlive-xetex
-texlive-plain-generic
 texlive-fonts-extra
-texlive-fonts-recommended
-texlive-lang-chinese
 texlive-latex-extra
 texlive-latex-recommended
 texlive-humanities
 texlive-music
 texlive-science
 latexmk
-lmodern
-latexdiff
 
 # Other useful document-related tools
-pandoc
 imagemagick
 # /end nbconvert/myst tools
 
@@ -67,11 +40,9 @@ ruby
 ack   # powerful grep-like tool
 pydf  # colorized disk usage
 tmux
-screen
 htop
 nnn   # cmd line file manager
 zsh
-rsync
 tig  # console UI for git
 multitail
 
@@ -94,7 +65,6 @@ firefox
 chromium-browser
 
 # GUI text editors
-emacs
 vim-gtk3
 gedit
 
